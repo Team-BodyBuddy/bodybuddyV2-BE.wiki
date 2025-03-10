@@ -1,4 +1,6 @@
 
 ***
+## Ground Rule
+***
 
-## GROUND RULE
+
